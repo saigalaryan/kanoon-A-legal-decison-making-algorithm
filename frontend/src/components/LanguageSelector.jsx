@@ -1,0 +1,2 @@
+import {useTranslation} from "react-i18next";import {LANGUAGES} from "../utils/constants";
+export default function LanguageSelector(){const{i18n}=useTranslation();return <select className="input max-w-40" value={i18n.language} onChange={e=>{localStorage.setItem("i18nextLng",e.target.value);i18n.changeLanguage(e.target.value)}}>{LANGUAGES.map(([c,n])=><option key={c} value={c}>{n}</option>)}</select>}

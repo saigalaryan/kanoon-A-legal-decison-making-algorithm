@@ -1,0 +1,2 @@
+import {useSpeechRecognition} from "react-speech-kit";import {useState} from "react";
+export function useVoice(onText){const[transcript,setTranscript]=useState("");const[recording,setRecording]=useState(false);const{listen,stop,supported}=useSpeechRecognition({onResult:r=>{setTranscript(r);onText?.(r)}});function start(lang="en-IN"){setRecording(true);listen({lang,interimResults:false})}function end(){setRecording(false);stop()}return{supported,recording,transcript,start,end};}

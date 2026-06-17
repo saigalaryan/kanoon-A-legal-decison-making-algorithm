@@ -1,0 +1,250 @@
+{
+  "description": "Crime in India 2022 is a three volume report published by the National Crime Records Bureau.\r\nIt has detailed statistics at state and city level on different types of crimes in India in 2022.",
+  "keywords": [
+    "Crime"
+  ],
+  "license": {
+    "title": "Other (Public Domain)",
+    "type": "other-pd"
+  },
+  "name": "crime-in-india-2022",
+  "resources": [
+    {
+      "description": "Volume 1 of Crime in India 2022 published by National Crime Records Bureau (NCRB)",
+      "format": "PDF",
+      "name": "crime-in-india-2022-vol-1",
+      "path": "crime-in-india-2022-vol-1.pdf",
+      "sources": [
+        {
+          "path": "https://data.opencity.in/dataset/fcb23738-6a70-42d4-9aa9-6a5e1aa5ce18/resource/2f0461a6-7f09-47f1-ae1e-43b68d888599/download/1701607577crimeinindia2022book1.pdf",
+          "title": "Crime in India 2022 - Vol 1"
+        }
+      ],
+      "title": "Crime in India 2022 - Vol 1"
+    },
+    {
+      "description": "Volume II of crime in India 2022 a report published by NCRB",
+      "format": "PDF",
+      "name": "crime-in-india-2022-vol-2",
+      "path": "crime-in-india-2022-vol-2.pdf",
+      "sources": [
+        {
+          "path": "https://data.opencity.in/dataset/fcb23738-6a70-42d4-9aa9-6a5e1aa5ce18/resource/752b0f96-1546-42b1-b6a7-c691021754fd/download/1701608364crimeinindia2022book2.pdf",
+          "title": "Crime in India 2022 - Vol 2"
+        }
+      ],
+      "title": "Crime in India 2022 - Vol 2"
+    },
+    {
+      "description": "Crime in India Volume III is the third volume of the report published by NCRB",
+      "format": "PDF",
+      "name": "crime-in-india-2022-vol-3",
+      "path": "crime-in-india-2022-vol-3.pdf",
+      "sources": [
+        {
+          "path": "https://data.opencity.in/dataset/fcb23738-6a70-42d4-9aa9-6a5e1aa5ce18/resource/d4b642dc-035b-4743-8515-efd09a17c9ed/download/1701608543crimeinindia2022book3.pdf",
+          "title": "Crime in India 2022 - Vol 3"
+        }
+      ],
+      "title": "Crime in India 2022 - Vol 3"
+    },
+    {
+      "description": "Stats of crimes against women in major cities in India in 2022",
+      "format": "CSV",
+      "name": "crimes-against-women-in-metros-2022",
+      "path": "crimes-against-women-in-metros-2022.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "Cities",
+            "type": "string"
+          },
+          {
+            "name": "2020",
+            "type": "number"
+          },
+          {
+            "name": "2021",
+            "type": "number"
+          },
+          {
+            "name": "2022",
+            "type": "number"
+          },
+          {
+            "name": "Population (in lakhs 2011)",
+            "type": "number"
+          },
+          {
+            "name": "Rate of crime",
+            "type": "number"
+          },
+          {
+            "name": "Chargesheet rate (%)",
+            "type": "number"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "path": "https://data.opencity.in/dataset/fcb23738-6a70-42d4-9aa9-6a5e1aa5ce18/resource/2176f9d3-19ea-4280-9b82-e643cfb5255d/download/ncrb-crimes-against-women-cities-2022.csv",
+          "title": "Crimes Against Women in Metros 2022"
+        }
+      ],
+      "title": "Crimes Against Women in Metros 2022"
+    },
+    {
+      "description": "Stats of crimes against senior citizens  in major cities in India in 2022",
+      "format": "CSV",
+      "name": "crimes-against-senior-citizens-in-metros-2022",
+      "path": "https://data.opencity.in/dataset/fcb23738-6a70-42d4-9aa9-6a5e1aa5ce18/resource/893b745e-1d8b-4035-848f-1088cf49b639/download/ncrb-crimes-against-senior-citizens-cities-2022.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "Cities",
+            "type": "string"
+          },
+          {
+            "name": "2020",
+            "type": "number"
+          },
+          {
+            "name": "2021",
+            "type": "number"
+          },
+          {
+            "name": "2022",
+            "type": "number"
+          },
+          {
+            "name": "Chargesheet rate (%)",
+            "type": "string"
+          }
+        ]
+      },
+      "title": "Crimes Against Senior Citizens in Metros 2022"
+    },
+    {
+      "description": "Stats of crimes/atrocities against SCs in major cities in India in 2022",
+      "format": "CSV",
+      "name": "crimes-against-scs-in-metros-2022",
+      "path": "https://data.opencity.in/dataset/fcb23738-6a70-42d4-9aa9-6a5e1aa5ce18/resource/a6065812-c505-411f-a92c-285173a857f6/download/ncrb-crimes-against-scs-cities-2022.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "Cities",
+            "type": "string"
+          },
+          {
+            "name": "2020",
+            "type": "number"
+          },
+          {
+            "name": "2021",
+            "type": "number"
+          },
+          {
+            "name": "2022",
+            "type": "number"
+          },
+          {
+            "name": "Chargesheet rate (%)",
+            "type": "number"
+          }
+        ]
+      },
+      "title": "Crimes Against SCs in Metros 2022"
+    },
+    {
+      "description": "Stats of economic crimes in the form of cheating, forgery, etc in major cities in India in 2022",
+      "format": "CSV",
+      "name": "economic-crimes-in-metros-in-2022",
+      "path": "https://data.opencity.in/dataset/fcb23738-6a70-42d4-9aa9-6a5e1aa5ce18/resource/dfe45c5e-ae42-4042-9104-174bdcc3be0a/download/ncrb-economic-crimes-cities-2022.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "Cities",
+            "type": "string"
+          },
+          {
+            "name": "2020",
+            "type": "number"
+          },
+          {
+            "name": "2021",
+            "type": "number"
+          },
+          {
+            "name": "2022",
+            "type": "number"
+          },
+          {
+            "name": "Population (in lakhs 2011)",
+            "type": "number"
+          },
+          {
+            "name": "Rate of crime",
+            "type": "number"
+          },
+          {
+            "name": "Chargesheet rate (%)",
+            "type": "number"
+          }
+        ]
+      },
+      "title": "Economic Crimes in Metros in 2022"
+    },
+    {
+      "description": "Stats of cyber crimes in major cities in India in 2022",
+      "format": "CSV",
+      "name": "cyber-crimes-in-metros-in-2022",
+      "path": "cyber-crimes-in-metros-in-2022.csv",
+      "sources": [
+        {
+          "path": "https://data.opencity.in/dataset/fcb23738-6a70-42d4-9aa9-6a5e1aa5ce18/resource/3ce372d7-27fd-407f-9ff4-d66378774975/download/ncrb-cyber-crimes-cities-2022.csv",
+          "title": "Cyber Crimes in Metros in 2022"
+        }
+      ],
+      "title": "Cyber Crimes in Metros in 2022"
+    },
+    {
+      "description": "Stats of crimes against children in major cities in India in 2022",
+      "format": "CSV",
+      "name": "crimes-against-children-in-metros-2022",
+      "path": "https://data.opencity.in/dataset/fcb23738-6a70-42d4-9aa9-6a5e1aa5ce18/resource/2b5001d0-daf4-4a79-8f4d-f1ab039ec16b/download/ncrb-crimes-against-children-cities-2022.csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "Cities",
+            "type": "string"
+          },
+          {
+            "name": "2020",
+            "type": "number"
+          },
+          {
+            "name": "2021",
+            "type": "number"
+          },
+          {
+            "name": "2022",
+            "type": "number"
+          },
+          {
+            "name": "Chargesheet rate (%)",
+            "type": "number"
+          }
+        ]
+      },
+      "title": "Crimes Against Children in Metros 2022"
+    }
+  ],
+  "sources": [
+    {
+      "email": "vaidyanathanramany@iimb.ac.in",
+      "name": "Vaidyanathan R",
+      "web": "https://ncrb.gov.in/"
+    }
+  ],
+  "title": "Crime in India 2022"
+}

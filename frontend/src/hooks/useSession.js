@@ -1,0 +1,1 @@
+import {useMemo} from "react";export function useSession(){return useMemo(()=>{let id=localStorage.getItem("kanoon_session_id");if(!id){id=crypto.randomUUID();localStorage.setItem("kanoon_session_id",id)}return id},[]);}

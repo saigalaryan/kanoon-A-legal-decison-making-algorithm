@@ -1,0 +1,46 @@
+station_id,name,city,state,latitude,longitude,phone,address,jurisdiction_area
+ps-delhi-connaught-place,Connaught Place Police Station,New Delhi,Delhi,28.6330,77.2195,112,"Connaught Place, New Delhi",Connaught Place
+ps-delhi-parliament-street,Parliament Street Police Station,New Delhi,Delhi,28.6247,77.2090,112,"Parliament Street, New Delhi",Parliament Street
+ps-delhi-karol-bagh,Karol Bagh Police Station,New Delhi,Delhi,28.6514,77.1900,112,"Karol Bagh, New Delhi",Karol Bagh
+ps-mumbai-colaba,Colaba Police Station,Mumbai,Maharashtra,18.9155,72.8258,112,"Colaba, Mumbai",Colaba
+ps-mumbai-bandra,Bandra Police Station,Mumbai,Maharashtra,19.0544,72.8406,112,"Bandra West, Mumbai",Bandra
+ps-bengaluru-cubbon-park,Cubbon Park Police Station,Bengaluru,Karnataka,12.9763,77.5950,112,"Cubbon Park, Bengaluru",Cubbon Park
+ps-bengaluru-koramangala,Koramangala Police Station,Bengaluru,Karnataka,12.9352,77.6245,112,"Koramangala, Bengaluru",Koramangala
+ps-chennai-egmore,Egmore Police Station,Chennai,Tamil Nadu,13.0732,80.2609,112,"Egmore, Chennai",Egmore
+ps-chennai-adyar,Adyar Police Station,Chennai,Tamil Nadu,13.0067,80.2570,112,"Adyar, Chennai",Adyar
+ps-kolkata-lalbazar,Lalbazar Police Headquarters,Kolkata,West Bengal,22.5726,88.3639,112,"Lalbazar Street, Kolkata",Central Kolkata
+ps-kolkata-park-street,Park Street Police Station,Kolkata,West Bengal,22.5522,88.3529,112,"Park Street, Kolkata",Park Street
+ps-hyderabad-abids,Abids Police Station,Hyderabad,Telangana,17.3898,78.4756,112,"Abids, Hyderabad",Abids
+ps-hyderabad-banjara-hills,Banjara Hills Police Station,Hyderabad,Telangana,17.4126,78.4483,112,"Banjara Hills, Hyderabad",Banjara Hills
+ps-pune-shivajinagar,Shivajinagar Police Station,Pune,Maharashtra,18.5308,73.8475,112,"Shivajinagar, Pune",Shivajinagar
+ps-pune-koregaon-park,Koregaon Park Police Station,Pune,Maharashtra,18.5362,73.8938,112,"Koregaon Park, Pune",Koregaon Park
+ps-jaipur-ashok-nagar,Ashok Nagar Police Station,Jaipur,Rajasthan,26.9124,75.7873,112,"Ashok Nagar, Jaipur",Ashok Nagar
+ps-lucknow-hazratganj,Hazratganj Police Station,Lucknow,Uttar Pradesh,26.8505,80.9467,112,"Hazratganj, Lucknow",Hazratganj
+ps-andhra-pradesh-control-room,Visakhapatnam City Police Control Room,Visakhapatnam,Andhra Pradesh,17.6868,83.2185,112,"Police control room, Visakhapatnam, Andhra Pradesh",Visakhapatnam city jurisdiction
+ps-arunachal-pradesh-control-room,Itanagar City Police Control Room,Itanagar,Arunachal Pradesh,27.0844,93.6053,112,"Police control room, Itanagar, Arunachal Pradesh",Itanagar city jurisdiction
+ps-assam-control-room,Guwahati City Police Control Room,Guwahati,Assam,26.1445,91.7362,112,"Police control room, Guwahati, Assam",Guwahati city jurisdiction
+ps-bihar-control-room,Patna City Police Control Room,Patna,Bihar,25.5941,85.1376,112,"Police control room, Patna, Bihar",Patna city jurisdiction
+ps-chhattisgarh-control-room,Raipur City Police Control Room,Raipur,Chhattisgarh,21.2514,81.6296,112,"Police control room, Raipur, Chhattisgarh",Raipur city jurisdiction
+ps-goa-control-room,Panaji City Police Control Room,Panaji,Goa,15.4909,73.8278,112,"Police control room, Panaji, Goa",Panaji city jurisdiction
+ps-gujarat-control-room,Ahmedabad City Police Control Room,Ahmedabad,Gujarat,23.0225,72.5714,112,"Police control room, Ahmedabad, Gujarat",Ahmedabad city jurisdiction
+ps-haryana-control-room,Gurugram City Police Control Room,Gurugram,Haryana,28.4595,77.0266,112,"Police control room, Gurugram, Haryana",Gurugram city jurisdiction
+ps-himachal-pradesh-control-room,Shimla City Police Control Room,Shimla,Himachal Pradesh,31.1048,77.1734,112,"Police control room, Shimla, Himachal Pradesh",Shimla city jurisdiction
+ps-jharkhand-control-room,Ranchi City Police Control Room,Ranchi,Jharkhand,23.3441,85.3096,112,"Police control room, Ranchi, Jharkhand",Ranchi city jurisdiction
+ps-kerala-control-room,Kochi City Police Control Room,Kochi,Kerala,9.9312,76.2673,112,"Police control room, Kochi, Kerala",Kochi city jurisdiction
+ps-madhya-pradesh-control-room,Bhopal City Police Control Room,Bhopal,Madhya Pradesh,23.2599,77.4126,112,"Police control room, Bhopal, Madhya Pradesh",Bhopal city jurisdiction
+ps-manipur-control-room,Imphal City Police Control Room,Imphal,Manipur,24.8170,93.9368,112,"Police control room, Imphal, Manipur",Imphal city jurisdiction
+ps-meghalaya-control-room,Shillong City Police Control Room,Shillong,Meghalaya,25.5788,91.8933,112,"Police control room, Shillong, Meghalaya",Shillong city jurisdiction
+ps-mizoram-control-room,Aizawl City Police Control Room,Aizawl,Mizoram,23.7271,92.7176,112,"Police control room, Aizawl, Mizoram",Aizawl city jurisdiction
+ps-nagaland-control-room,Kohima City Police Control Room,Kohima,Nagaland,25.6751,94.1086,112,"Police control room, Kohima, Nagaland",Kohima city jurisdiction
+ps-odisha-control-room,Bhubaneswar City Police Control Room,Bhubaneswar,Odisha,20.2961,85.8245,112,"Police control room, Bhubaneswar, Odisha",Bhubaneswar city jurisdiction
+ps-punjab-control-room,Ludhiana City Police Control Room,Ludhiana,Punjab,30.9010,75.8573,112,"Police control room, Ludhiana, Punjab",Ludhiana city jurisdiction
+ps-sikkim-control-room,Gangtok City Police Control Room,Gangtok,Sikkim,27.3314,88.6138,112,"Police control room, Gangtok, Sikkim",Gangtok city jurisdiction
+ps-tripura-control-room,Agartala City Police Control Room,Agartala,Tripura,23.8315,91.2868,112,"Police control room, Agartala, Tripura",Agartala city jurisdiction
+ps-uttarakhand-control-room,Dehradun City Police Control Room,Dehradun,Uttarakhand,30.3165,78.0322,112,"Police control room, Dehradun, Uttarakhand",Dehradun city jurisdiction
+ps-andaman-and-nicobar-islands-control-room,Port Blair City Police Control Room,Port Blair,Andaman and Nicobar Islands,11.6234,92.7265,112,"Police control room, Port Blair, Andaman and Nicobar Islands",Port Blair city jurisdiction
+ps-chandigarh-control-room,Chandigarh City Police Control Room,Chandigarh,Chandigarh,30.7333,76.7794,112,"Police control room, Chandigarh, Chandigarh",Chandigarh city jurisdiction
+ps-dadra-and-nagar-haveli-and-daman-and-diu-control-room,Daman City Police Control Room,Daman,Dadra and Nagar Haveli and Daman and Diu,20.3974,72.8328,112,"Police control room, Daman, Dadra and Nagar Haveli and Daman and Diu",Daman city jurisdiction
+ps-jammu-and-kashmir-control-room,Srinagar City Police Control Room,Srinagar,Jammu and Kashmir,34.0837,74.7973,112,"Police control room, Srinagar, Jammu and Kashmir",Srinagar city jurisdiction
+ps-ladakh-control-room,Leh City Police Control Room,Leh,Ladakh,34.1526,77.5771,112,"Police control room, Leh, Ladakh",Leh city jurisdiction
+ps-lakshadweep-control-room,Kavaratti City Police Control Room,Kavaratti,Lakshadweep,10.5593,72.6358,112,"Police control room, Kavaratti, Lakshadweep",Kavaratti city jurisdiction
+ps-puducherry-control-room,Puducherry City Police Control Room,Puducherry,Puducherry,11.9416,79.8083,112,"Police control room, Puducherry, Puducherry",Puducherry city jurisdiction

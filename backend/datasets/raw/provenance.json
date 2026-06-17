@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://data.opencity.in/dataset/b2d3ff5c-b109-42ad-afe0-b244c26505cd/resource/a4496020-4d71-4533-9041-d18e3bedb911/download/2176f9d3-19ea-4280-9b82-e643cfb5255d.csv",
+    "saved_path": "datasets\\raw\\2176f9d3-19ea-4280-9b82-e643cfb5255d.csv",
+    "sha256": "93a7596163c46f6acf303905f6b9cbb251d7e2f7eb6a0d228db67d82f72cb162",
+    "bytes": 853,
+    "extracted_files": []
+  },
+  {
+    "url": "https://data.opencity.in/dataset/b2d3ff5c-b109-42ad-afe0-b244c26505cd/resource/b976380f-d61e-42cc-852a-eb209d661660/download/3ce372d7-27fd-407f-9ff4-d66378774975.csv",
+    "saved_path": "datasets\\raw\\3ce372d7-27fd-407f-9ff4-d66378774975.csv",
+    "sha256": "1ea6180704528cff24b16f9a37c5ac5220ac428b05a4d0bc8a64576ed74c1674",
+    "bytes": 798,
+    "extracted_files": []
+  },
+  {
+    "url": "https://raw.githubusercontent.com/navneet-nmk/Indian-Crime-Data/master/crime_data.csv",
+    "saved_path": "datasets\\raw\\crime_data.csv",
+    "sha256": "d0e0c8cd3d9a3b2597959c4b6e57c63c4dbd3c34216d6c5fbf504ff85a11865b",
+    "bytes": 64285,
+    "extracted_files": []
+  },
+  {
+    "url": "https://raw.githubusercontent.com/navneet-nmk/Indian-Crime-Data/master/crime_data.csv",
+    "saved_path": "datasets\\raw\\crime_data.csv",
+    "sha256": "d30406c09b3d4187c53bc97eccc4273ede8f207c9641226d844b93fecccd2039",
+    "bytes": 205809,
+    "extracted_files": []
+  },
+  {
+    "url": "https://data.opencity.in/dataset/b2d3ff5c-b109-42ad-afe0-b244c26505cd/resource/cf2830a8-fd47-4f56-9f40-671f56a8117d/download",
+    "saved_path": "datasets\\raw\\source-377087674e20.zip",
+    "sha256": "d3018628880c975797ef96992dc31e8ac9bc112f52898b75cfdd6218d3f395bb",
+    "bytes": 26806021,
+    "extracted_files": [
+      "datasets\\raw\\extracted\\source-377087674e20\\crime-in-india-2022-vol-1.pdf",
+      "datasets\\raw\\extracted\\source-377087674e20\\crime-in-india-2022-vol-2.pdf",
+      "datasets\\raw\\extracted\\source-377087674e20\\crime-in-india-2022-vol-3.pdf",
+      "datasets\\raw\\extracted\\source-377087674e20\\crimes-against-women-in-metros-2022.csv",
+      "datasets\\raw\\extracted\\source-377087674e20\\cyber-crimes-in-metros-in-2022.csv",
+      "datasets\\raw\\extracted\\source-377087674e20\\datapackage.json"
+    ]
+  }
+]
